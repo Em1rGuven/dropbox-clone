@@ -19,6 +19,7 @@ var (
 )
 
 func init() {
+	_, _ = os.Create(".log")
 	var err error
 	if err = godotenv.Load(".env"); err != nil {
 		log.Fatal("Error loading .env file")
